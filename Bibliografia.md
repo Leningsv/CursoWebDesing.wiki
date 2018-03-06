@@ -5,3 +5,5 @@
 1. Imagenes Gratis: https://unsplash.com/
 
 1. Comprecion Imagenes: https://tinypng.com/
+
+1. Texturas: https://www.toptal.com/designers/subtlepatterns/
