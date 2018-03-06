@@ -7,3 +7,5 @@
 1. Comprecion Imagenes: https://tinypng.com/
 
 1. Texturas: https://www.toptal.com/designers/subtlepatterns/
+
+1. Gradientes: http://www.colorzilla.com/gradient-editor/
